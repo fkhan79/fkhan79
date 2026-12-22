@@ -15,7 +15,7 @@ Passionate about knowledge sharing: 28+ years teaching undergraduates/graduates 
 
 ## 🌟 Professional Highlights
 
-- **Global Tech Lead-Retail and SME Channels ** @ Masherq Global Network (April 2026–To Date)  
+- **Global Tech Lead-Retail and SME Channels** @ Masherq Global Network (April 2026–To Date)  
   Global tech lead for Mashreq Bank Retail and SME Business
 
 - **Head of Engineering & Development** @ EvantageSoft Pvt Ltd (Nov 2024–Jan 2026)  
