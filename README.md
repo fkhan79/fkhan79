@@ -40,7 +40,7 @@ Passionate about knowledge sharing: 28+ years teaching undergraduates/graduates 
 ## 🛠️ Key Technical Expertise
 
 **Languages**  
-Golang • Python • Java / JEE • TypeScript • JavaScript • PHP • C# • ASP.NET • HTML5 • PL/SQL • T-SQL
+Golang • Python • Java / JEE • TypeScript • JavaScript • PHP • C# • ASP.NET • HTML5 • PL/SQL • T-SQL • Rust
 
 **Architecture & Tools**  
 Microservices • REST APIs • API Gateways (WSO2) • Event-driven (Kafka/RabbitMQ patterns)  
@@ -87,4 +87,4 @@ Feel free to reach out via LinkedIn or email.
 *"Blending deep technical execution with lifelong commitment to knowledge-sharing and social impact."*
 
 ---
-Last updated: March 2026
+Last updated: December 2026
